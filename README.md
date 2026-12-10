@@ -27,8 +27,8 @@ Other: Git, Docker, VSCode, MVC
 ### Stats
 <p align="left">
 <a href="https://github.com/ylfyt">
-  <img height="137" src="https://github-stats-extended.vercel.app/api?username=ylfyt&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="137" src="https://github-stats-extended.vercel.app/api/top-langs?username=ylfyt&show_icons=true&locale=en&layout=compact&langs_count=8&theme=radical&hide=html,css"/>
-  <img height="137" src="https://streak-stats.demolab.com?user=ylfyt&theme=radical"/>
+  <img height="132" src="https://github-stats-extended.vercel.app/api?username=ylfyt&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <img height="132" src="https://github-stats-extended.vercel.app/api/top-langs?username=ylfyt&show_icons=true&locale=en&layout=compact&langs_count=8&theme=radical&hide=html,css"/>
+  <img height="132" src="https://streak-stats.demolab.com?user=ylfyt&theme=radical"/>
 </a>
 </p>
