@@ -25,22 +25,10 @@ Other: Git, Docker, VSCode, MVC
 
 
 ### Stats
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/ylfyt">
-        <img src="https://github-stats-extended.vercel.app/api?username=ylfyt&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ylfyt">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ylfyt&show_icons=true&locale=en&layout=compact&langs_count=8&theme=radical&hide=html,css" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ylfyt">
-        <img src="https://streak-stats.demolab.com?user=ylfyt&theme=radical" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="left">
+<a href="https://github.com/ylfyt">
+  <img height="115" src="https://github-stats-extended.vercel.app/api?username=ylfyt&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <img height="115" src="https://github-stats-extended.vercel.app/api/top-langs?username=ylfyt&show_icons=true&locale=en&layout=compact&langs_count=8&theme=radical&hide=html,css"/>
+  <img height="115" src="https://streak-stats.demolab.com?user=ylfyt&theme=radical"/>
+</a>
+</p>
